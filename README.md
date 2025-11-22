@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Kalpesh</h1>
+<h3 align="center">Web Developer | Tech Enthusiast</h3>
 
-<!--
-**techwithkalp/techwithkalp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+🌱 Currently learning: React & Node.js  
+💻 I love building responsive & modern web applications  
+📫 Contact me: ravatkalpesh67@gmail.com  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Skills
+- HTML, CSS, JavaScript
+- Bootstrap
+- PHP & MySQL
+- Git & GitHub
+
+---
+
+### 🔥 Projects
+- Portfolio Website  
+- Online Clothing Store (PHP + MySQL)  
+- Login System with Dashboard  
+
+---
+
+### 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=techwithkalp&show_icons=true&locale=en)
+
+---
+
+Thanks for visiting my profile ✨  
+Feel free to explore my projects 🚀
