@@ -25,7 +25,7 @@
 ---
 
 ### 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=techwithkalp&show_icons=true&locale=en)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kalpesh&show_icons=true&locale=en)
 
 ---
 
